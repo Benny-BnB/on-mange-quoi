@@ -59,7 +59,17 @@
    "count": 137,
    "food": 38,
    "fetchedAt": "2026-12-07T17:25:14.529Z"
+  },
+  "w51-2026-fr": {
+   "slug": "w51-2026-fr",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-25",
+   "status": "ok",
+   "message": null,
+   "count": 144,
+   "food": 40,
+   "fetchedAt": "2026-12-16T23:10:21.674Z"
   }
  },
- "updatedAt": "2026-12-07T17:25:14.529Z"
+ "updatedAt": "2026-12-16T23:10:21.674Z"
 }
