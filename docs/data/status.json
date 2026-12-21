@@ -59,7 +59,17 @@
    "count": 144,
    "food": 40,
    "fetchedAt": "2026-12-16T23:10:21.674Z"
+  },
+  "w52-2026-fr": {
+   "slug": "w52-2026-fr",
+   "validFrom": null,
+   "validTo": null,
+   "status": "incomplete",
+   "message": "Extraction à vérifier : dates de validité introuvables",
+   "count": 131,
+   "food": 34,
+   "fetchedAt": "2026-12-21T13:25:10.471Z"
   }
  },
- "updatedAt": "2026-12-17T11:51:23.415Z"
+ "updatedAt": "2026-12-21T13:25:10.471Z"
 }
